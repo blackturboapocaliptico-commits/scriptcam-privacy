@@ -1,0 +1,2 @@
+# scriptcam-privacy
+ScriptCam Privacy
